@@ -1,0 +1,17 @@
+node_modules/
+checks/*.jpg
+checks/*.pdf
+checks/drafts/
+.DS_Store
+
+# Local references and generated files, including embedded site photos
+/assets/photos.json
+/index.html
+/*.pdf
+/*.png
+/*.csv
+/*.json
+!/package.json
+!/package-lock.json
+.env
+.env.*
